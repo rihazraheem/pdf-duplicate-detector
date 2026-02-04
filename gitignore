@@ -1,0 +1,6 @@
+# .gitignore
+pdfs/
+duplicate_results.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
